@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BerAT ♡ Zebra</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Playfair Display',serif;
+overflow:hidden;
+background:black;
+color:white;
+text-align:center;
+}
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+object-fit:cover;
+filter:blur(6px) brightness(0.5);
+animation:zoom 30s infinite alternate ease-in-out;
+z-index:-2;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+
+.overlay{
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(to bottom,rgba(0,0,0,0.4),rgba(0,0,0,0.8));
+z-index:-1;
+}
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:90%;
+}
+
+h1{
+font-size:48px;
+letter-spacing:4px;
+margin-bottom:20px;
+opacity:0;
+animation:fadeIn 3s forwards;
+}
+
+@keyframes fadeIn{
+to{opacity:1;}
+}
+
+.line{
+width:80px;
+height:2px;
+background:white;
+margin:20px auto;
+opacity:0.6;
+}
+
+.message{
+margin-top:30px;
+font-size:20px;
+opacity:0;
+transition:2s;
+line-height:1.6;
+}
+
+button{
+margin-top:40px;
+padding:14px 32px;
+background:white;
+color:black;
+border:none;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#f5f5f5;
+transform:scale(1.05);
+}
+
+.music-link{
+margin-top:20px;
+font-size:16px;
+opacity:0;
+transition:2s;
+}
+
+.music-link a{
+color:#ffd1dc;
+text-decoration:underline;
+}
+
+.final{
+margin-top:40px;
+font-size:26px;
+opacity:0;
+transition:2s;
+letter-spacing:1px;
+}
+
+.date{
+margin-top:15px;
+font-size:16px;
+opacity:0;
+letter-spacing:3px;
+transition:2s;
+}
+</style>
+</head>
+
+<body>
+
+<img src="foto.jpg" class="bg">
+<div class="overlay"></div>
+
+<div class="container">
+<h1>BerAT ♡ Zebra</h1>
+<div class="line"></div>
+
+<p class="message" id="mesaj">
+04.01.26’dan beri kalbimin en güzel yerindesin.  
+Dilerim ki hayatımın her anında, her sabahında ve her hayalinde sen olursun.  
+İyi ki varsın, iyi ki benimlesin 🤍
+</p>
+
+<button onclick="baslat()">Hazırım 🤍</button>
+
+<p class="music-link" id="musicLink">
+🎵 Müziği açmak için:  
+<a href="https://youtu.be/aDju79MtUR8" target="_blank">
+Dilerim Ki – YouTube
+</a>
+</p>
+
+<p class="final" id="finalText">
+Sonnnsssuuzaaa kadaarrr seniii seveecegimiii billl aşkilletammm 🤍
+</p>
+
+<p class="date" id="dateText">04.01.26</p>
+
+</div>
+
+<script>
+function baslat(){
+
+document.getElementById("mesaj").style.opacity = 1;
+document.getElementById("musicLink").style.opacity = 1;
+
+setTimeout(()=>{
+document.getElementById("finalText").style.opacity = 1;
+document.getElementById("dateText").style.opacity = 0.8;
+},6000);
+
+}
+</script>
+
+</body>
+</html>
